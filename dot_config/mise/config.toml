@@ -1,0 +1,13 @@
+[tools]
+herdr = "latest"
+node = "24.17.0"
+zig = "latest"
+
+[env]
+# Keep pi's agent dir (settings, auth, sessions, extensions) under ~/.config
+PI_CODING_AGENT_DIR = '{{env.USERPROFILE}}\.config\pi'
+
+[settings]
+# Parity with the old fnm setup (FNM_VERSION_FILE_STRATEGY=local):
+# honour .node-version / .nvmrc per project.
+idiomatic_version_file_enable_tools = ["node"]
