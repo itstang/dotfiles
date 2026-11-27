@@ -1,0 +1,14 @@
+{
+  "lastChangelogVersion": "1.6.1",
+  "defaultProvider": "opencode-go",
+  "defaultModel": "deepseek-v4.1-flash",
+  "defaultThinkingLevel": "high",
+  "hideThinkingBlock": false,
+  "terminal": {
+    "showTerminalProgress": true
+  },
+  "theme": "dark",
+  "packages": [
+    "npm:pi-polish"
+  ]
+}
