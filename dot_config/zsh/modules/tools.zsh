@@ -1,4 +1,5 @@
 eval "$(starship init zsh --print-full-init)"
-eval "$(fnm env --use-on-cd --shell zsh)"
+# eval "$(fnm env --use-on-cd --shell zsh)"
 eval "$(zoxide init zsh --cmd cd)"
-# eval "$(mise activate zsh)"
+eval "$(mise activate zsh)"
+eval "$(wt config shell init zsh)"
